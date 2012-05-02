@@ -10,7 +10,7 @@ The plan below describes the major changes we plan to make to Mendicant Universi
 
 **4. We will radically simplify our infrastructure.**
 
-**5. We will advance the "Mendicant mindset" through independent projects.**
+**5. We will advance Mendicant University's culture through independent projects.**
 
 
 

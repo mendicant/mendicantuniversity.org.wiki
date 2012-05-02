@@ -52,7 +52,7 @@ We plan to put all of our current infrastructure into hibernation mode, includin
 * All mailing lists except the to-be-created community mailing list
 * github.com/mendicant-university (replaced by github.com/mendicant)
 * The existing public website (to be replaced by a simple Jekyll site)
-* Pretty much everything else we built
+* Pretty much everything else we built that is currently still being maintained
 
 
 

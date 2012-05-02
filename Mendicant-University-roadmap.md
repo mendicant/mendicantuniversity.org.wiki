@@ -6,7 +6,7 @@ The fancy info-graphic below will give you a birds eye view, but be sure to read
 
 ![](http://i.imgur.com/FkLXt.png)
 
-## Specific Plans
+The following details should help explain what the hell this pretty picture is actually trying to express.
 
 **1. We are placing an immediate hold on all of our active projects and courses.**
 

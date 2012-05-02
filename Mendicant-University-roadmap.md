@@ -1,4 +1,4 @@
-NOTE: If you weren't present for the town hall planning meeting on this topic, please read why [[Mendicant University needs to change |We need to change (2012 05 02)]]. The historical background provided in that page is important for understanding why we plan to make the changes described here.
+> NOTE: If you weren't present for the town hall planning meeting on this topic, please read why [[Mendicant University needs to change |We need to change (2012 05 02)]]. The historical background provided in that page is important for understanding why we plan to make the changes described here.
 
 This roadmap describes the major changes we plan to make to Mendicant University, both as a school and a community, and we will begin working on it immediately as of 2012-05-02. We have reached the point where the organization has become too complicated to incrementally refactor, so we have decided a ground-up rewrite of our working practices is in order. In that sense, you can think of this as a way of killing *"the Mendicant University organization"* in the name of advancing *"the Mendicant University community"*.
 

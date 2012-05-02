@@ -6,7 +6,7 @@ The fancy info-graphic below will give you a birds eye view, but be sure to read
 
 ![](http://i.imgur.com/FkLXt.png)
 
-As you can see from the picture, the new Mendicant University will be very different from our current program. The following five-step plan describes how this will all play out.
+As you can see from the picture, the new Mendicant University will be very different. The following five-step plan describes how this will all play out.
 
 **1. We are placing an immediate hold on all of our active projects and courses.**
 

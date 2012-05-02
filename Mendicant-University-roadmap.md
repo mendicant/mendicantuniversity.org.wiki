@@ -54,7 +54,7 @@ We plan to put all of our current infrastructure into hibernation mode, includin
 * The existing public website (to be replaced by a simple Jekyll site)
 * Pretty much everything else we built that is currently still being maintained
 
-This does not mean these projects are destined to die, in fact we expect many of them will spring back to life and be better than ever soon enough. However, it does mean that we plan on starting with almost nothing so that we can try to keep our dependencies to a minimum. 
+This does not mean these projects are destined to die, in fact we expect many of them will spring back to life and be better than ever soon enough. However, it does mean that we plan on starting with almost nothing so that we can try to keep our dependencies to a minimum. At first, the new Mendicant University tech stack will consist of nothing more than a single IRC channel, a single mailing list, a single wiki, and a single jekyll-based website hosted via Github pages. 
 
 **5. We will advance Mendicant University's culture through independent projects.**
 

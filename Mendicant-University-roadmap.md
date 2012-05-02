@@ -6,7 +6,7 @@ The fancy info-graphic below will give you a birds eye view, but be sure to read
 
 ![](http://i.imgur.com/FkLXt.png)
 
-Just by looking at that picture, you probably have a sense of how different the new Mendicant University will be. In particular, we expect to do the following things right away:
+Just by looking at that picture, you probably have a sense of how different the new Mendicant University will be. The details that follow will help explain more about why we plan to do these things.
 
 **1. We are placing an immediate hold on all of our active projects and courses.**
 

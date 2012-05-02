@@ -42,6 +42,20 @@ The new Mendicant University is going to be a much more transparent, democratic 
 
 **4. We will radically simplify our infrastructure.**
 
+We plan to put all of our current infrastructure into hibernation mode, including all of the following resources:
+
+* school.mendicantuniversity.org (University-Web, already in hibernation)
+* community.mendicantuniversity.org
+* puzzlenode.com
+* Liskov/ClubHouse/Zipline
+* All IRC channels except #mendicant
+* All mailing lists except the to-be-created community mailing list
+* github.com/mendicant-university (replaced by github.com/mendicant)
+* The existing public website (to be replaced by a simple Jekyll site)
+* Pretty much everything else we built
+
+
+
 **5. We will advance Mendicant University's culture through independent projects.**
 
 

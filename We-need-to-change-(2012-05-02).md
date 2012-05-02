@@ -10,5 +10,7 @@ If you add up the work done in a single core course, it tallies over 1000 hours.
 
 ![](http://i.imgur.com/xBySb.png)
 
-When you think about the fact that we have run a total of 11 of these courses, and several others for our alumni, all running on top of infrastructure that we built and maintained as a group of volunteers, it really is quite remarkable. However, in recent times it has become clear that our strengths are also our weaknesses.
+When you think about the fact that we have run a total of 11 of these courses, and several others for our alumni, all running on top of infrastructure that we built and maintained as a group of volunteers, it really is quite remarkable. However, in recent times it has become clear that our strengths are also our weaknesses. While it may be hard to stare into our own shadow, it is something that must be done if we wish to truly thrive in the end.
+
+
  

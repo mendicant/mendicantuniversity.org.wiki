@@ -58,6 +58,6 @@ This does not mean these projects are destined to die, in fact we expect many of
 
 **5. We will advance Mendicant University's culture through independent projects.**
 
-**6. We will fully embrace organizational transparency**
+**6. We will become the most transparent organization we can possibly be.**
 
 

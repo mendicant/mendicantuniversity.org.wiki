@@ -26,7 +26,7 @@ Open-ended office hours would be run by and for the MU community, and would be s
 
 To promote a sense of continuity and cohesiveness, we will have various kinds of recurring activities and some sequential activities as well. However, the level of organization would always be some small block of time on the calendar, so it should make it much easier for both those running activities and those participating in them to try out new things without making a huge commitment.
 
-If it's possible to do so, we'd like to make it so that all our activities are non-overlapping, making it so that there is always something going on, but that you never need to choose between doing one thing or another.
+If it's possible to do so, we'd like to make it so that all our activities are non-overlapping, making it so that there is always something going on, but that you never need to choose between doing one thing or another. We may also end up with a range of asynchronous activities for those who have a hard time attending particular meetings at particular times, but time will tell.
 
 **3. We will open ourselves up to the world.**
 

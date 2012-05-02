@@ -2,6 +2,10 @@ NOTE: If you weren't present for the town hall planning meeting on this topic, p
 
 The plan below describes the major changes we plan to make to Mendicant University, both as a school and a community, and we will begin working on it immediately as of 2012-05-02. We have reached the point where the organization has become too complicated to incrementally refactor, so we have decided a ground-up rewrite of our working practices is in order. In that sense, you can think of this as a way of killing *"the Mendicant University organization"* in the name of advancing *"the Mendicant University community"*.
 
+The fancy info-graphic below will give you a birds eye view, but be sure to read the outline that follows it for details.
+
+![](http://i.imgur.com/FkLXt.png)
+
 **1. We are placing an immediate hold on all of our active projects and courses.**
 
 Because we're trying to pull off a revolution rather than a reform, we don't want our old plans to get in the way of our new vision. This means that in order to make this transition go faster, we are officially putting all of our projects and courses on hold indefinitely. The basic idea is that the really good ideas and projects will find a way to bring themselves back to life, and those that weren't as important to us will go into hibernation.

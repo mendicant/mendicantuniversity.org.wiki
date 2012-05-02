@@ -79,7 +79,18 @@ The new name we will use for those independent projects is MUx, in the same spir
 * The project is in good standing with the Mendicant University community (i.e. the general consensus of the community is that the project ought to be an MUx project, or at least there aren't any blocking concerns from active community members about the use of the label)
 * The MU community members involved with the project expect it to be able to uphold these standards indefinitely.
 
-Those projects who meet these criteria will be advertised on the Mendicant University website, and will be able to make use of Mendicant University resources and the efforts of our community members (where appropriate) to advance their work. However, they will be fully independently run, and would not directly depend on MU nor would MU have any direct control over these projects. It might be helpful to think of this label as being more like a trade certification and less like a labor union in nature.
+Those projects who meet these criteria will be advertised on the Mendicant University website, and will be able to make use of Mendicant University resources and the efforts of our community members (where appropriate) to advance their work. However, they will be fully independently run, and would not directly depend on MU nor would MU have any direct control over these projects. It might be helpful to think of this label as being more like a trade certification and less like a labor union in nature, but we won't know how exactly to manage the MUx identity until we have a few projects actively running under its name.
+
+Some examples of projects that may become MUx projects in the near future, provided that we can find folks to support them moving forward include:
+
+* The mendicant 1-1 mentoring program
+* PuzzleNode
+* Mendicant's community website
+* The Mission of Mercy Rails application
+* The Swan4Kids website
+* The Ruby Documentation Project
+
+All of our community members are encouraged to propose their own ideas for MUx projects as soon as we've established how exactly they will work.
 
 **6. We will become the most transparent organization we can possibly be.**
 

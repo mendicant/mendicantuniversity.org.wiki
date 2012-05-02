@@ -1,4 +1,4 @@
-*Written on 2012.05.02 to explain the motivation for a sweeping round of changes to the way MU works, and to provide a bit of historical background*
+> Written on 2012.05.02 to explain the motivation for a sweeping round of changes to the way MU works, and to provide a bit of historical background
 
 For two years, Mendicant University has been an ambitious social experiment in education for software developers. Although we have mostly conducted our work in private, we have maintained a continuous focus on working on projects that benefit the public in various ways. This page provides some historical background on how that has served us well in the past, but also shows why our future requires a significant change in our overall strategy.
 

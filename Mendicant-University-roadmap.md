@@ -6,6 +6,8 @@ The fancy info-graphic below will give you a birds eye view, but be sure to read
 
 ![](http://i.imgur.com/FkLXt.png)
 
+In particular, we expect to do the following things in the near future:
+
 **1. We are placing an immediate hold on all of our active projects and courses.**
 
 Because we're trying to pull off a revolution rather than a reform, we don't want our old plans to get in the way of our new vision. This means that in order to make this transition go faster, we are officially putting all of our projects and courses on hold indefinitely. The basic idea is that the really good ideas and projects will find a way to bring themselves back to life, and those that weren't as important to us will go into hibernation.

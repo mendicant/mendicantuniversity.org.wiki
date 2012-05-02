@@ -1,3 +1,5 @@
+*Written on 2012.05.02 to explain the motivation for a sweeping round of changes to the way MU works, and to provide a bit of historical background*
+
 For two years, Mendicant University has been an ambitious social experiment in education for software developers, conducted mostly in private but with a continuous focus on working on projects that benefit the public in various ways.
 
 The private nature of our program helped us create a safe and welcoming microcosm of the open source software development world, in which learners could thrive together. This close-knit and small community helped us establish deeper social connections that helped us create a culture that emphasizes the value of meaningful work in software development, rather than just focusing on improving our vocational skills. Although we did our work in private, we continuously pushed work out there into the public through various contributions to open source projects. For a long time, this "private workspace, public works" model served us well.

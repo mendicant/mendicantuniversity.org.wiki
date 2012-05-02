@@ -8,6 +8,8 @@ The plan below describes the major changes we plan to make to Mendicant Universi
 
 **3) We will open ourselves up to the world**
 
+**4) We will radically simplify our infrastructure**
+
 **4) We will advance the "Mendicant mindset" through independent projects**
 
 

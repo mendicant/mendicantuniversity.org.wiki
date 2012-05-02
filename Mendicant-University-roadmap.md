@@ -6,6 +6,8 @@ The plan below describes the major changes we plan to make to Mendicant Universi
 
 Because we're trying to pull off a revolution rather than a reform, we don't want our old plans to get in the way of our new vision. This means that in order to make this transition go faster, we are officially putting all of our projects and courses on hold indefinitely. The basic idea is that the really good ideas and projects will find a way to bring themselves back to life, and those that weren't as important to us will go into hibernation.
 
+In particular, this means that we are suspending our work on the June mentoring month, and all existing MU infrastructure, including the community web application, and that we are cancelling the September core skills course.
+
 **2. We will become a school without courses.**
 
 **3. We will open ourselves up to the world.**

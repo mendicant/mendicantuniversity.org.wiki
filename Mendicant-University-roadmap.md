@@ -18,6 +18,8 @@ In particular, this means that we are suspending our work on the June mentoring 
 
 We are proud of what an excellent course our core skills course has become, but given that each one of them [costs over 1000 person-hours to run](http://i.imgur.com/xBySb.png), they are no longer practical or sustainable for us. Even our alumni courses cost somewhere on the order of 400-600 person-hours, which simply means that we're putting a lot of energy behind a single kind of activity that could be distributed in a much more flexible way.
 
+Rather than focusing on our courses, we will instead focus on well-defined, low commitment activities that fit on a timescale ranging from an hour to a day.
+
 **3. We will open ourselves up to the world.**
 
 **4. We will radically simplify our infrastructure.**

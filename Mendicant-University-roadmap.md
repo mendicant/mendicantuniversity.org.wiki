@@ -70,7 +70,16 @@ This change in infrastructure will almost certainly result in things getting too
 
 **5. We will advance Mendicant University's culture through independent projects.**
 
-Now that Mendicant University has developed some clear goals and cultural values, it is possible for our community members to bring those ideas into the world through their own projects.
+Now that Mendicant University has developed some clear goals and cultural values, it is possible for our community members to bring those ideas into the world through their own projects. For that reason, we plan to create a shared identity that can be used by our community members to indicate their affiliation with Mendicant University, even if the project itself is not maintained by our community as a whole.
+
+The new name we will use for those independent projects is MUx, in the same spirit that TED has TEDx and MIT has MITx. We still need to work out the details, but the rough criteria for identifying a given project as "An MUx project" would be something like the following:
+
+* The project is consistent with Mendicant University cultural values, and embodies them in some way.
+* The project is run by or is significantly influenced by at least one active Mendicant University community member
+* The project is in good standing with the Mendicant University community (i.e. the general consensus of the community is that the project ought to be an MUx project, or at least there aren't any blocking concerns from active community members about the use of the label)
+* The MU community members involved with the project expect it to be able to uphold these standards indefinitely.
+
+Those projects who meet these criteria will be advertised on the Mendicant University website, and will be able to make use of Mendicant University resources and the efforts of our community members (where appropriate) to advance their work. However, they will be fully independently run, and would not directly depend on MU nor would MU have any direct control over these projects. It might be helpful to think of this label as being more like a trade certification and less like a labor union in nature.
 
 **6. We will become the most transparent organization we can possibly be.**
 

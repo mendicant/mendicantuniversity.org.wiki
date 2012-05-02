@@ -4,13 +4,13 @@ The plan below describes the major changes we plan to make to Mendicant Universi
 
 **1. We are placing an immediate hold on all of our active projects and courses.**
 
-**2. We will become a "school without courses"**
+**2. We will become a "school without courses".**
 
-**3. We will open ourselves up to the world**
+**3. We will open ourselves up to the world.**
 
-**4. We will radically simplify our infrastructure**
+**4. We will radically simplify our infrastructure.**
 
-**5. We will advance the "Mendicant mindset" through independent projects**
+**5. We will advance the "Mendicant mindset" through independent projects.**
 
 
 

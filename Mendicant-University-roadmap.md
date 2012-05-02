@@ -56,7 +56,7 @@ We plan to put all of our current infrastructure into hibernation mode, includin
 
 This does not mean these projects are destined to die, in fact we expect many of them will spring back to life and be better than ever soon enough. However, it does mean that we plan on starting with almost nothing so that we can try to keep our dependencies to a minimum. At first, the new Mendicant University tech stack will consist of nothing more than a single IRC channel, a single mailing list, a single wiki, and a single jekyll-based website hosted via Github pages. We expect that we will quickly outgrow this humble setup, but we want to wait until something becomes very painful again before layering in more stuff.
 
-The benefits of taking this approach are numerous:
+The benefits of taking this approach are numerous, but the ones below are probably the most important:
 
 1) If you are on our mailing list and in our IRC channel, you will be able to participate in EVERY Mendicant University core activity. Our plan to eliminate overlap between activities will hopefully make this manageable, but we will use things like subject tags and IRC topics if necessary to help make filtering of information easier, and we will document how you can go about doing that!
 
@@ -65,6 +65,8 @@ The benefits of taking this approach are numerous:
 3) The static website will give us a way to decentralize announcements and activity listings, because committers will be able to update it directly, and new-comers will be able to fork the project and give us a pull request. This will help make the barrier to entry low while giving us a small amount of control over what activities get scheduled when, and by who.
 
 4) Anyone who knows how to use Github, IRC, and Mailman will know how to use all of our resources. But for those that don't, we will try to collect existing documentation or write our own to make it easier for folks to participate. We may also embed an IRC widget into the website to allow folks to get involved with us right away.
+
+This change in infrastructure will almost certainly result in things getting too noisy over time, but as we repeatedly ask ourselves "what is the smallest change we can make to solve this problem?", we will be able to organically grow towards a solution that is still a lot more lightweight than how we are currently doing things. Before that happens though, the consolidation of infrastructure and resources will make it easier for newcomers to get involved and get to know our existing community members, which will help us educate others about our cultural values and goals.
 
 **5. We will advance Mendicant University's culture through independent projects.**
 

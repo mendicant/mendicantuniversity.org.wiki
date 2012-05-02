@@ -90,7 +90,7 @@ Some examples of projects that may become MUx projects in the near future, provi
 * The Swan4Kids website
 * The Ruby Documentation Project
 
-We'd love to hear other ideas for MUx projects as soon as we've established how exactly this shared identity program will work.
+We'd love to hear other ideas for MUx projects as soon as we've established how this shared identity program will work.
 
 **6. We will become the most transparent organization we can possibly be.**
 

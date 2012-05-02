@@ -2,15 +2,15 @@ NOTE: If you weren't present for the town hall planning meeting on this topic, p
 
 The plan below describes the major changes we plan to make to Mendicant University, both as a school and a community, and we will begin working on it immediately as of 2012-05-02. We have reached the point where the organization has become too complicated to incrementally refactor, so we have decided a ground-up rewrite of our working practices is in order. In that sense, you can think of this as a way of killing *"the Mendicant University organization"* in the name of advancing *"the Mendicant University community"*.
 
-**1) We are placing an immediate hold on all of our active projects and courses.**
+**1. We are placing an immediate hold on all of our active projects and courses.**
 
-**2) We will become a "school without courses"**
+**1. We will become a "school without courses"**
 
-**3) We will open ourselves up to the world**
+**1. We will open ourselves up to the world**
 
-**4) We will radically simplify our infrastructure**
+**1. We will radically simplify our infrastructure**
 
-**4) We will advance the "Mendicant mindset" through independent projects**
+**1. We will advance the "Mendicant mindset" through independent projects**
 
 
 

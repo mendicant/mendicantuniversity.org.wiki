@@ -70,6 +70,8 @@ This change in infrastructure will almost certainly result in things getting too
 
 **5. We will advance Mendicant University's culture through independent projects.**
 
+Now that Mendicant University has developed some clear goals and cultural values, it is possible for our community members to bring those ideas into the world through their own projects.
+
 **6. We will become the most transparent organization we can possibly be.**
 
 

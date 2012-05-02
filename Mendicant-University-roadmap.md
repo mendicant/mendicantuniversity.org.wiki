@@ -6,7 +6,7 @@ The fancy info-graphic below will give you a birds eye view, but be sure to read
 
 ![](http://i.imgur.com/FkLXt.png)
 
-As you can see from the picture, the new Mendicant University will be very different from our current program. The details below will give you a better sense of what exactly we plan to change and why.
+As you can see from the picture, the new Mendicant University will be very different from our current program. The following details explain what exactly we plan to change and why.
 
 **1. We are placing an immediate hold on all of our active projects and courses.**
 

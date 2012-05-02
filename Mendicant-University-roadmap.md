@@ -6,7 +6,7 @@ The fancy info-graphic below will give you a birds eye view, but be sure to read
 
 ![](http://i.imgur.com/FkLXt.png)
 
-As you can see from the picture, the new Mendicant University will be very different. The following five-step plan describes how this will all play out.
+As you can see from the picture, the new Mendicant University will be very different. The following six-point plan describes how this will all play out.
 
 **1. We are placing an immediate hold on all of our active projects and courses.**
 
@@ -54,13 +54,10 @@ We plan to put all of our current infrastructure into hibernation mode, includin
 * The existing public website (to be replaced by a simple Jekyll site)
 * Pretty much everything else we built that is currently still being maintained
 
-
+This does not mean these projects are destined to die, in fact we expect many of them will spring back to life and be better than ever soon enough. However, it does mean that we want to take an approach of starting with nothing and seeing just how little tooling we can get away with for running our core operations.
 
 **5. We will advance Mendicant University's culture through independent projects.**
 
-
-
-
-
+**6. We will fully embrace organizational transparency**
 
 

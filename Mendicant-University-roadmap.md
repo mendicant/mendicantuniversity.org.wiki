@@ -2,11 +2,11 @@ NOTE: If you weren't present for the town hall planning meeting on this topic, p
 
 This roadmap describes the major changes we plan to make to Mendicant University, both as a school and a community, and we will begin working on it immediately as of 2012-05-02. We have reached the point where the organization has become too complicated to incrementally refactor, so we have decided a ground-up rewrite of our working practices is in order. In that sense, you can think of this as a way of killing *"the Mendicant University organization"* in the name of advancing *"the Mendicant University community"*.
 
-The fancy info-graphic below will give you a birds eye view, but be sure to read the outline that follows it for details.
+The fancy info-graphic below will give you a birds eye view, but be sure to read the outline that follows it for details. 
 
 ![](http://i.imgur.com/FkLXt.png)
 
-As you can see from the picture, the new Mendicant University will be very different from our current program.
+As you can see from the picture, the new Mendicant University will be very different from our current program. The following five-step plan describes how this will all play out.
 
 **1. We are placing an immediate hold on all of our active projects and courses.**
 

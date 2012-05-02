@@ -94,4 +94,6 @@ We'd love to hear other ideas for MUx projects as soon as we've established how 
 
 **6. We will become the most transparent organization we can possibly be.**
 
+The last two years have not been a good example of what true transparency looks like. Instead, we should use this wiki page as an example of what we'll strive towards moving forward. No longer will Mendicant University be a school which exists mostly in the head of a single individual: we will take great care to document our processes and plans so that all of our community members can contribute to them.
 
+As we work through this transition, we will continue to update this wiki, and we will also start posting announcements and frequent updates about our progress via our new website as soon as it is set up. The biggest challenge with becoming an open and much more decentralized community will be to educate people on what exactly it is we are trying to do, so we are going to focus a lot of our efforts there. This is something all existing community members can help with, so please do let us know if you think of a way to lend a helping hand.

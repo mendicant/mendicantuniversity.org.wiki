@@ -1,4 +1,5 @@
-**Giving people voice on IRC**
+
+<u>Giving people voice on IRC</u>
 
 We are using the voice flag on IRC to make it easier for newcomers to identify existing MU community members. Anyone who is an active participant in our community who has shown that they understand and appreciate our cultural values should be given voice. In particular, this applies to all folks who were part of the alumni network, but other people can be given voice as well as long as they are trusted members of our community.
 

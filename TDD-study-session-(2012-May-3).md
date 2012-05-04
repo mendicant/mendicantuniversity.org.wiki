@@ -2,7 +2,7 @@ On 2012 May 3 Gregory Brown and Eric Hodel ran a study session on test-driven de
 
 ---
 
-### Full Transcript
+### Transcript
 
 **seacreature:** 	Hi everyone, we'll get started in a just a couple minutes 	05:32 PM
 

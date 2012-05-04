@@ -2,6 +2,8 @@ On 2012 May 3 Gregory Brown and Eric Hodel ran a study session on test-driven de
 
 ## Meeting Summary
 
+The discussion centered around the challenges involved in testing [Blind](https://github.com/elm-city-craftworks/blind), a positional audio game built by Gregory for [a Practicing Ruby article](http://practicingruby.com/articles/shared/rvzglzyshhuu).
+
 ## Meeting Transcript
 
 **seacreature:** 	Hi everyone, we'll get started in a just a couple minutes 	05:32 PM

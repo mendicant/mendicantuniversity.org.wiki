@@ -1,6 +1,6 @@
 On 2012 May 3 Gregory Brown and Eric Hodel ran a study session on test-driven development. This page includes a summary of the findings from that meeting, as well as the full meeting transcript.
 
-### Full Transcript
+## Full Transcript
 
 **seacreature:** 	Hi everyone, we'll get started in a just a couple minutes 	05:32 PM
 

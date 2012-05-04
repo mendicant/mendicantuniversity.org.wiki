@@ -1,0 +1,3 @@
+This will be more fleshed out eventually, right now it's just a place to dump ideas to be cleaned up later.
+
+**Make sure to write a good summary of your event**. Live events are great because they can be very dynamic and interactive, but without a nicely synthesized report of what happened, much of what was discussed will only be forgotten. If you are running a study session, arrange to have someone write up a nice summary and post it to the wiki. Then, post a short abstract of what went on and a link to the wiki page via a mendicantuniversity.org update.

@@ -1,4 +1,4 @@
-> Transcript from a test-driven development dialogue between Gregory Brown (seacreature) and Eric Hodel (drbrain) in the #mendicant IRC channel (2012 May 03)
+## Full Transcript
 
 **seacreature:** 	Hi everyone, we'll get started in a just a couple minutes 	05:32 PM
 

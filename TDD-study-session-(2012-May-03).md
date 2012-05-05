@@ -85,6 +85,8 @@ In Blind, while some attempts were made to isolate the UI code from the underlyi
 
 3) One of the main things that motivates black-box UI testing is that it can be hard to know what information you in order to debug the various problems that can arise. So by testing from the outermost layer, it is possible to at least detect when a problem occurs, even if you have not yet discovered why the problem has happened. Good debugging output and event logging can really help make acceptance tests (as well as manual testing) more fruitful, and can provide the information that is needed to write more focused tests at a lower level. Without that information, the results of a failed UI test run can be very opaque.
 
+This topic is one that we could have probably discussed further, but Eric's experience with this particular problem was somewhat limited. This could be a good topic for future study, so please let us know if you have useful resources or suggestions!
+
 ### Magic numbers + brittle tests
 
 ### Speeding up the refactoring feedback loop

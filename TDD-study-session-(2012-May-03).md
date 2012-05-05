@@ -18,6 +18,9 @@ A good deal of time was spent discussing testing code which depends on randomiza
 (distance - epsilon .. distance + epsilon).include?(detonation_distance)
 ```
 
+We also discussed whether the intermittent test failures and far reaching effects of rounding errors might be a sign of a design problem (both with the code and tests), but didn't come to any clear conclusions.
+
+
 
 ## Meeting Transcript
 

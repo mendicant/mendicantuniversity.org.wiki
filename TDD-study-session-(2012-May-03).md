@@ -22,20 +22,19 @@ We also discussed whether the intermittent test failures and far reaching effect
 
 ### Callback testing
 
+Blind uses a simple callback based system for handling game events, and to test this system, I wanted to verify that the right callbacks were being called at the right time. The following example shows how I approached the problem:
+
 ```ruby
-  it "must trigger an event when the danger zone is reached" do
-    alert = false
+  it "must trigger an event when deep space is reached" do
+    dead = false
 
-    game.on_event(:enter_region, :danger_zone) { alert = true }
-    game.on_event(:leave_region, :danger_zone) { alert = false }
+    game.on_event(:enter_region, :deep_space) { dead = true }
 
-    refute alert, "should not enable alert before danger zone is reached"
+    refute dead, "should not be dead before the outer rim is reached"
 
-    game.move(100,0)
-    assert alert, "should endable alert once danger zone is reached"
+    game.move(500,500)
 
-    game.move(-1, -1)
-    refute alert, "should disable alert once danger zone is exited"
+    assert dead, "should be dead once the outer rim is reached"
   end
 ```
 

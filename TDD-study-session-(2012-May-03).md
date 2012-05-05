@@ -43,7 +43,8 @@ We thought about this problem for a while, but both Eric and the others who were
 We came up with a couple of our own similarly messy ideas, such as the following:
 
 ```ruby
-  # this approach is possible but very brittle as it relies on storing yield status in instance variables
+  # this approach is possible but very brittle as it relies on 
+  # storing yield status in instance variables
   it "must trigger an event when deep space is reached" do
     game.on_event(:enter_region, :deep_space, &must_yield)
 
@@ -71,6 +72,8 @@ We came up with a couple of our own similarly messy ideas, such as the following
     assert callback.called?, "should be dead once the outer rim is reached"
   end
 ```
+
+With the best alternatives we could come up with still not feeling satisfying, we decided to accept this as a wart and move on. But we'd definitely be interested in hearing what others think about this problem!
 
 ### Acceptance testing through the UI
 

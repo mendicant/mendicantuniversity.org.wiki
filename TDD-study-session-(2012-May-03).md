@@ -77,6 +77,12 @@ With the best alternatives we could come up with still not feeling satisfying, w
 
 ### Acceptance testing through the UI
 
+In Blind, while some attempts were made to isolate the UI code from the underlying game engine, the interface between them was still somewhat brittle. Whenever a major change was made to the game engine, even small changes to its surface would cause problems in the front-end. These issues were tricky to track down, because they typically would occur only when particular game events were triggered. To deal with this problem, Gregory built a small tool to simulate user input and play through an entire game. We discussed the pros and cons of this approach, as well as the general problem of testing in complex environments. In particular, we came up with the following thoughts:
+
+1) The difficulty of UI testing is mostly dependent on what tools are available at the framework level (or provided by third party libraries). In modern development, things like capybara abstract away a lot of the details of the delivery mechanism to make acceptance testing through the UI easy, which makes writing tests around the paths through your application very profitable. However, in an experimental and immature framework like Ray, it is necessary to learn a lot of low level details of the framework in order to be able to write meaningful UI tests, and this drives the cost up. This isn't a criticism of the framework but rather something to be aware of as an application developer: if adequate testing tools don't exist for your framework of choice, you may need to build and maintain them yourself! 
+
+2) Because testing code through the UI is often hard unless there is really good framework support for it, clean separation between UI code and underlying business logic are that much more important. With some refactorings, much of the problems found in the Blind game could have tested at a lower level with less effort.
+
 ### Magic numbers + brittle tests
 
 ### Speeding up the refactoring feedback loop

@@ -120,6 +120,17 @@ We discussed how to improve these tests, and ended up settling on the idea that 
 
 Gregory pointed out that the reason he used more messy looking points (even though they also used a 3-4-5 triangle), was to make it more likely to catch subtle failures in the underlying implementation. But Eric convincingly argued that when it comes to simple problems like computing Euclidean distance, it is unlikely that things would work incorrectly, and that it would be better to add additional tests later rather than start with messy tests. Both agreed that if the computation under test was more complicated, using messy data might be beneficial, but that in this case it was overkill and not especially helpful.
 
+Some other uses of hard-coded values in Blind were not so straightforward. When the procedures under test are not so universally understood, arbitrary hard-coded values look far more ugly:
+
+```ruby
+  it "must be able to look up regions by position" do
+    world.region_at(Blind::Point.new(0,0)).must_equal(:safe_zone)
+    world.region_at(Blind::Point.new(20,0)).must_equal(:mine_field)
+    world.region_at(Blind::Point.new(100,0)).must_equal(:danger_zone)
+    world.region_at(Blind::Point.new(120,0)).must_equal(:deep_space)
+  end
+```
+
 ### Speeding up the refactoring feedback loop
 
 ### Other things to check out

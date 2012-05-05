@@ -103,6 +103,20 @@ The first group of magic numbers we discussed were somewhat innocuous ones. Thes
   end
 ```
 
+We discussed how to improve these tests, and ended up settling on the idea that a combination of simple documentation and easier to understand hardcoded values would make them much better:
+
+```ruby
+  it "must compute distance between itself and another point" do
+    # use a 3-4-5 triangle for simplicity
+    point_a = Blind::Point.new(0, 0)
+    point_b = Blind::Point.new(3, 4)
+
+    # compute two-dimensional Euclidean distance 
+    # DETAILS: http://en.wikipedia.org/wiki/Euclidean_distance#Two_dimensions
+
+    point_a.distance(point_b).must_equal(5)
+    point_b.distance(point_a).must_equal(5)
+  end
 ### Speeding up the refactoring feedback loop
 
 ### Other things to check out

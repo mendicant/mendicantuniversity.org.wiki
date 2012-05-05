@@ -4,7 +4,9 @@ On 2012 May 3 Gregory Brown and Eric Hodel ran a study session on test-driven de
 
 The discussion centered around the challenges involved in testing [Blind](https://github.com/elm-city-craftworks/blind), a positional audio game built by Gregory for [a Practicing Ruby article](http://practicingruby.com/articles/shared/rvzglzyshhuu). While working on that game, Gregory stumbled over a bunch of TDD-related problems, and so this study session was set up to explore those challenges.
 
-A good deal of time was spent discussing testing code which depends on **randomization**. Blind relies on randomization to place game elements (mines, exits, etc.) at arbitrary positions within the game world, and this presented some challenges in testing. One problem that was due to some floating point rounding errors, the tests which verified that a player was within detonation range of a mine, or that a mine was in the correct region of the world would end up failing. Eric (others) suggested a few things to deal with this problem:
+### Randomization
+
+A good deal of time was spent discussing testing code which depends on randomization. Blind relies on randomization to place game elements (mines, exits, etc.) at arbitrary positions within the game world, and this presented some challenges in testing. One problem that was due to some floating point rounding errors, the tests which verified that a player was within detonation range of a mine, or that a mine was in the correct region of the world would end up failing. Eric (others) suggested a few things to deal with this problem:
 
 1) For tests that only implicitly relied on the randomization of the game elements, setting a fixed seed for the randomizer would at least guarantee consistent results across test runs. In Ruby 1.9, it is possible to make instances of `Random`, so it would not be necessary to set the seed globally. Instead, an instance of `Random` could be injected as in [this example](https://gist.github.com/2589898).
 

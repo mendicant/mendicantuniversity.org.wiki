@@ -118,6 +118,8 @@ We discussed how to improve these tests, and ended up settling on the idea that 
   end
 ```
 
+Gregory pointed out that the reason he used more messy looking points (even though they also used a 3-4-5 triangle), was to make it more likely to catch subtle failures in the underlying implementation. But Eric convincingly argued that when it comes to simple problems like computing Euclidean distance, it is unlikely that things would work incorrectly, and that it would be better to add additional tests later rather than start with messy tests. Both agreed that if the computation under test was more complicated, using messy data might be beneficial, but that in this case it was overkill and not especially helpful.
+
 ### Speeding up the refactoring feedback loop
 
 ### Other things to check out

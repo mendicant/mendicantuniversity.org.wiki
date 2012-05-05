@@ -38,6 +38,40 @@ Blind uses a simple callback based system for handling game events, and to test 
   end
 ```
 
+We thought about this problem for a while, but both Eric and the others who were participating in the meeting said that this is probably how they would have written their tests as well. We talked about the possibility of introducing some testing framework level support for this kind of problem, and managed to dig up an old [RSpec issue](https://github.com/rspec/rspec-expectations/issues/7) in the process. That issue was never resolved, and the solutions discussed sounded pretty messy.
+
+We came up with a couple of our own similarly messy ideas, such as the following:
+
+```ruby
+  # this approach is possible but very brittle as it relies on storing yield status in instance variables
+  it "must trigger an event when deep space is reached" do
+    game.on_event(:enter_region, :deep_space, &must_yield)
+
+    refute_yielded, "should not be dead before the outer rim is reached"
+
+    game.move(500,500)
+
+    assert_yielded, "should be dead once the outer rim is reached"
+  end
+```
+
+```ruby
+  # this is somewhat cleaner, but still results in slightly hard to read code.
+  # so it's unclear whether the cure is worse than the disease.
+
+  it "must trigger an event when deep space is reached" do
+    callback = Mock.callback
+
+    game.on_event(:enter_region, :deep_space, &callback)
+
+    refute callback.called?, "should not be dead before the outer rim is reached"
+
+    game.move(500,500)
+
+    assert callback.called?, "should be dead once the outer rim is reached"
+  end
+```
+
 ### Acceptance testing through the UI
 
 ### Magic numbers + brittle tests

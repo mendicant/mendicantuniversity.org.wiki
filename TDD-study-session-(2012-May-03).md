@@ -113,10 +113,11 @@ We discussed how to improve these tests, and ended up settling on the idea that 
 
     # compute two-dimensional Euclidean distance 
     # DETAILS: http://en.wikipedia.org/wiki/Euclidean_distance#Two_dimensions
-
     point_a.distance(point_b).must_equal(5)
     point_b.distance(point_a).must_equal(5)
   end
+```
+
 ### Speeding up the refactoring feedback loop
 
 ### Other things to check out

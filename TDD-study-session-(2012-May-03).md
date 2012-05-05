@@ -151,6 +151,8 @@ Some other uses of hard-coded values in Blind were not so straightforward. When 
   end
 ```
 
+To clean these tests up, Gregory suggested the possibility of creating named fixture data (i.e. things like `fixtures[:safe_zone_points]`) but talked himself out of it because it seemed to make the tests too abstract. Eric suggested once more that the use of hard coded values was not necessarily the problem, but that the fact these tests seemed to be operating at many layers at once made it harder to keep track of what the various fixed points actually meant.
+
 ### Speeding up the refactoring feedback loop
 
 ### Other things to check out

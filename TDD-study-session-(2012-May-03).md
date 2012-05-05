@@ -22,6 +22,23 @@ We also discussed whether the intermittent test failures and far reaching effect
 
 ### Callback testing
 
+```ruby
+  it "must trigger an event when the danger zone is reached" do
+    alert = false
+
+    game.on_event(:enter_region, :danger_zone) { alert = true }
+    game.on_event(:leave_region, :danger_zone) { alert = false }
+
+    refute alert, "should not enable alert before danger zone is reached"
+
+    game.move(100,0)
+    assert alert, "should endable alert once danger zone is reached"
+
+    game.move(-1, -1)
+    refute alert, "should disable alert once danger zone is exited"
+  end
+```
+
 ### Acceptance testing through the UI
 
 ### Magic numbers + brittle tests

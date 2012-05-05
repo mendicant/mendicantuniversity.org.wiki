@@ -20,7 +20,13 @@ A good deal of time was spent discussing testing code which depends on randomiza
 
 We also discussed whether the intermittent test failures and far reaching effects of rounding errors might be a sign of a design problem (both with the code and tests), but didn't come to any clear conclusions.
 
+### Callback testing
 
+### Acceptance testing through the UI
+
+### Magic Numbers / Test Brittleness
+
+### Speeding up the refactoring feedback loop
 
 ## Meeting Transcript
 

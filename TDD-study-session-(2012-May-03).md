@@ -89,6 +89,20 @@ This topic is one that we could have probably discussed further, but Eric's expe
 
 ### Magic numbers + brittle tests
 
+The use of hard-coded values (AKA magic numbers) throughout Blind's tests made them somewhat brittle and opaque. Eric reviewed a few different test cases and shared his thoughts on how to improve them.
+
+The first group of magic numbers we discussed were somewhat innocuous ones. These were precomputed values to test simple, well known arguments. For example, the following tests were used to verify that the distance between two points could be computed:
+
+```ruby
+  it "must compute distance between itself and another point" do
+    point_a = Blind::Point.new(2, 3)
+    point_b = Blind::Point.new(-1, 7)
+
+    point_a.distance(point_b).must_equal(5)
+    point_b.distance(point_a).must_equal(5)
+  end
+```
+
 ### Speeding up the refactoring feedback loop
 
 ### Other things to check out

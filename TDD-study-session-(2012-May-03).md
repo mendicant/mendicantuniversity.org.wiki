@@ -81,6 +81,10 @@ With the best alternatives we could come up with still not feeling satisfying, w
 
 ### Speeding up the refactoring feedback loop
 
+### Additional Notes
+
+Elise / Moeck
+
 ## Meeting Transcript
 
 **seacreature:** 	Hi everyone, we'll get started in a just a couple minutes 	05:32 PM

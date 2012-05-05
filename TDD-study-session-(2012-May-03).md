@@ -12,8 +12,8 @@ A good deal of time was spent discussing testing code which depends on **randomi
 
 3) To deal with the root problem uncovered by the tests, some sort of fuzz factor would need to introduced. For example, some value epsilon could be established and then checks such as the following could be used:
 
-``` ruby
-(distance - $epsilon .. distance + epsilon).include?(detonation_distance)
+```ruby
+(distance - epsilon .. distance + epsilon).include?(detonation_distance)
 ```
 
 

@@ -83,6 +83,8 @@ In Blind, while some attempts were made to isolate the UI code from the underlyi
 
 2) Because testing code through the UI is often hard unless there is really good framework support for it, clean separation between UI code and underlying business logic are that much more important. With some refactorings, much of the problems found in the Blind game could have tested at a lower level with less effort.
 
+3) One of the main things that motivates black-box UI testing is that it can be hard to know what information you in order to debug the various problems that can arise. So by testing from the outermost layer, it is possible to at least detect when a problem occurs, even if you have not yet discovered why the problem has happened. Good debugging output and event logging can really help make acceptance tests (as well as manual testing) more fruitful, and can provide the information that is needed to write more focused tests at a lower level. Without that information, the results of a failed UI test run can be very opaque.
+
 ### Magic numbers + brittle tests
 
 ### Speeding up the refactoring feedback loop

@@ -24,7 +24,7 @@ We also discussed whether the intermittent test failures and far reaching effect
 
 ### Acceptance testing through the UI
 
-### Magic Numbers / Test Brittleness
+### Magic numbers + brittle tests
 
 ### Speeding up the refactoring feedback loop
 

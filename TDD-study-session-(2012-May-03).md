@@ -123,27 +123,30 @@ Gregory pointed out that the reason he used more messy looking points (even thou
 Some other uses of hard-coded values in Blind were not so straightforward. When the procedures under test are not so universally understood, arbitrary hard-coded values look far more ugly. Gregory was especially unsatisfied with his tests for the `Blind::World` object. You should check out [the full test file](https://github.com/elm-city-craftworks/blind/blob/3caee023f9807c082c9095cc6eaca358bae96cc0/test/world_test.rb) to see what a mess it is, but the code below should give you a rough sense of the story at a glance:
 
 ```ruby
+  it "must be able to look up regions by position" do
+    world.region_at(Blind::Point.new(0,0)).must_equal(:safe_zone)
+    world.region_at(Blind::Point.new(20,0)).must_equal(:mine_field)
+    world.region_at(Blind::Point.new(100,0)).must_equal(:danger_zone)
+    world.region_at(Blind::Point.new(120,0)).must_equal(:deep_space)
+  end
+
+  it "must have an exit position in the minefield" do
+    exit_position = world.positions.first(:exit)
+
+    distance = world.center_point.distance(exit_position)
+    minefield_range.must_include(distance)
+  end
+
+  it "must be able to determine the current position" do
+    world.reference_point.must_equal(Blind::Point.new(0,0))
+    
+    world.move_to(100,20)
+    world.reference_point.must_equal(Blind::Point.new(100,20))
+  end
+
   it "must locate points in the safe zone" do
     [[0,0], [19,0], [0,19.999]].each do |point|
       assert_region :safe_zone, point
-    end
-  end
-
-  it "must locate points in the mine field" do
-    [[20,0],[0,99]].each do |point|
-      assert_region :mine_field, point
-    end
-  end
-
-  it "must locate points in the danger zone" do
-    [[0,100],[60,80]].each do |point|
-      assert_region :danger_zone, point
-    end
-  end
-
-  it "must locate points in the outer rim" do
-    [[0,120], [120,0], [75, 150]].each do |point|
-      assert_region :deep_space, point
     end
   end
 ```

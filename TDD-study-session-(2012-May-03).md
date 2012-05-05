@@ -81,7 +81,7 @@ With the best alternatives we could come up with still not feeling satisfying, w
 
 ### Speeding up the refactoring feedback loop
 
-### Additional Notes
+### Other things to check out
 
 Elise / Moeck
 

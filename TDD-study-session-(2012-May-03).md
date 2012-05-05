@@ -22,7 +22,7 @@ We also discussed whether the intermittent test failures and far reaching effect
 
 ### Callback testing
 
-Blind uses a simple callback based system for handling game events, and to test this system, I wanted to verify that the right callbacks were being called at the right time. The following example shows how I approached the problem:
+Blind uses a simple callback based system for handling game events, and to test this system, Gregory wanted to verify that the right callbacks were being called at the right time. The following example shows how he approached the problem:
 
 ```ruby
   it "must trigger an event when deep space is reached" do

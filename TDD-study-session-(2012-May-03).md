@@ -120,7 +120,7 @@ We discussed how to improve these tests, and ended up settling on the idea that 
 
 Gregory pointed out that the reason he used more messy looking points (even though they also used a 3-4-5 triangle), was to make it more likely to catch subtle failures in the underlying implementation. But Eric convincingly argued that when it comes to simple problems like computing Euclidean distance, it is unlikely that things would work incorrectly, and that it would be better to add additional tests later rather than start with messy tests. Both agreed that if the computation under test was more complicated, using messy data might be beneficial, but that in this case it was overkill and not especially helpful.
 
-Some other uses of hard-coded values in Blind were not so straightforward. When the procedures under test are not so universally understood, arbitrary hard-coded values look far more ugly. Gregory was especially unsatisfied with his tests for the `Blind::World` object. You should check out the full test file to see what a mess it is, but the code below should give you a rough sense of the story at a glance:
+Some other uses of hard-coded values in Blind were not so straightforward. When the procedures under test are not so universally understood, arbitrary hard-coded values look far more ugly. Gregory was especially unsatisfied with his tests for the `Blind::World` object. You should check out [the full test file](https://github.com/elm-city-craftworks/blind/blob/3caee023f9807c082c9095cc6eaca358bae96cc0/test/world_test.rb) to see what a mess it is, but the code below should give you a rough sense of the story at a glance:
 
 ```ruby
   it "must be able to look up regions by position" do

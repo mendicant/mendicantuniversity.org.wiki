@@ -159,9 +159,13 @@ The basic realization that we settled on is that at the core of any project, som
 
 ### Speeding up the refactoring feedback loop
 
-### Other things to check out
+We wrapped up the discussion by talking about the challenges involved in making large refactorings while maintaining good test coverage. In particular, we agreed on the idea that spending too much time refactoring under the red light was just as bad or worse than refactoring with no test coverage at all. Gregory showed [an example of a single refactoring](https://github.com/elm-city-craftworks/blind/commit/6e04371b61720c588ed8d0b7d2fcd58beee6e3c0) that was a nightmare to pull off because of all the different changes it required. Eric pointed out that there were at least two changes being attempted at once in this code, and that was part of the problem.
 
-Elise / Moeck
+Gregory pointed out that in later refactorings on Blind, he didn't directly attack the change he wanted to make, but instead decided to make small refactorings in the general area around where the major refactoring needed to be done. His experience was that by smoothing out the general area with various small changes before making any major cuts, the total time through the feedback loop went down. Eric agreed that this was the right approach to take, and shared a few bits of advice to help make this kind of workflow easier.
+
+In particular, Eric recommended introducing new APIs before removing the old ones, and then gradually converting calling code to use the old APIs. Even if this leads to some messiness in the short term, it reduces the likelihood that you'll see a huge and disorienting failure cascade, which contributes to making changes one small step at a time. Eric pointed out with good test coverage, calls to the old API could finally be removed by placing them with dummy methods which simply raise an error. This is something that could also be accomplished through project-wide search tools like [ack](http://betterthangrep.com/), but the error-raising approach lets the code tell you where the problems are.
+
+In addition to these suggestions, Eric also pointed out a recent pairing experience which reminded him of [how he likes to work in small steps](http://blog.segment7.net/2012/05/03/mechanics-of-programming), as well as a [great talk on TDD by Gregory Moeck](http://www.confreaks.com/videos/659-rubyconf2011-why-you-don-t-get-mock-objects) which helps explain how to build nicely layered systems that may be easier to work with and refactor.
 
 ## Meeting Transcript
 

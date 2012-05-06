@@ -1,4 +1,4 @@
-On 2012 May 3 Gregory Brown and Eric Hodel ran a study session on test-driven development. This page includes a summary of the findings from that meeting, as well as the full meeting transcript.
+On 2012 May 3 [[Gregory Brown]] and [[Eric Hodel]] ran a study session on test-driven development. This page includes a summary of the findings from that meeting, as well as the full meeting transcript.
 
 ## Meeting Summary
 

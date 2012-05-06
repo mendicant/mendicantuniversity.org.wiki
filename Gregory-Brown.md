@@ -1,7 +1,5 @@
 These days I don't know whether to call myself a software developer, a teacher, or a writer. I suppose I am all of those things, at varying degrees of experience and quality. What I do know is that my passion lies in teaching others how to use their skills to do amazing things. By founding [Mendicant University](http://mendicantuniversity.org), I am now able to dedicate most of my efforts to helping and teaching others, and that makes me very happy.
 
-![](http://i.imgur.com/XylbLh.jpg)
-
 In addition to my work on this school, I also run the [Practicing Ruby Journal](http://practicingruby.com). It's a fairly unique publication that lets me reach a dedicated group of Ruby learners on a weekly basis so that I can share my experiences with them through my writing. This project is also very satisfying to me because the research I put into it helps me become a better teacher, which in turn helps improve Mendicant University over time.
 
 Before founding Mendicant University and beginning work on Practicing Ruby, I had worked on a few of projects you may already be familiar with. My most significant works include the [Ruby Best Practices](http://rubybestpractices.com) book published by O'Reilly and the  PDF generation library [Prawn](http://github.com/sandal/prawn). Working on these two projects gave me a great opportunity to interact with really smart folks in the Ruby community, and probably taught me most of what I now know about Ruby and free software development.

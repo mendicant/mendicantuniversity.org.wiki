@@ -5,3 +5,4 @@ The new Mendicant University should allow for community members to do what they 
 * [[Felipe Doria]]
 * [[Eric Gjertsen]]
 * [[Shane Emmons]]
+* [[Jordan Byron]]

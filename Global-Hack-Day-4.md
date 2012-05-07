@@ -1,0 +1,13 @@
+## 17 May 2012, 18:00 - 02:00 UTC
+
+Mendicant University is proud to be hosting its second global hack day on Thursday, May 17. [Check out this announcement for details](http://mendicantuniversity.org/activities/2012/05/17/global-hack-day-4.html), but all are welcome to participate, whether they are MU community members or not. 
+
+Check out what folks did on the last three hack days [here](https://github.com/mendicant-university/hackday/wiki/Global-Hack-Day-1), [here](https://github.com/mendicant-university/hackday/wiki/Global-Hack-Day-2), and [here](https://github.com/mendicant-university/hackday/wiki/Global-Hack-Day-3).
+
+Please add your name and what you plan to work on during the hack day below. If you don't have a project to work on, list yourself anyway to let folks know you'd be willing to help them with their work.
+
+You can also use [this etherpad](http://mendicantuniversity.org:9001/p/hackday4) for any discussion where that's more suitable.
+
+### People and Projects
+
+_Your name and plans here._

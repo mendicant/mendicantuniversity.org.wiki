@@ -10,5 +10,5 @@ You can also use [this etherpad](http://mendicantuniversity.org:9001/p/hackday4)
 
 ### People and Projects
 
-_Your name and plans here._
+_Your name and plans here._  
 [Francesco Rodríguez](https://github.com/frodsan) - Rails issues and docs.

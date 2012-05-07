@@ -10,6 +10,9 @@ Welcome Mendicant Gamers! Please add yourself below to each of the applicable ga
   - Diablo III
   - Star Craft II
 
+- Gonzalo Rodriguez: **Nerian**
+  - Warcraft 3, mostly Dota
+
 # Minecraft
 
 - Shane Emmons: **semmons99**

@@ -4,4 +4,6 @@ I picked up Ruby sometime around 2004 but didn't really "get it" until I read [w
 
 Soon after my session I began to mentor in other core course, took the alumni teaching course and ultimately became the first alumni staff member in June 2011. After that I co-taught a number of the core courses with Greg and helped where I could with the rest of the organization. With Mendicant's new focus, I will be offering weekly office hours to fellow Rubyists in the #mendicant IRC channel.
 
+<center>
 ![on the bay](http://farm7.staticflickr.com/6210/6051597068_5fd33e4ded.jpg)
+</center>

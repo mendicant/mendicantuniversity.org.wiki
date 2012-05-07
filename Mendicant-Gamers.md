@@ -2,22 +2,31 @@ Welcome Mendicant Gamers! Please add yourself below to each of the applicable ga
 
 # Battle.net
 
-- Shane Emmons
-  - Diablo 3 - **semmons99**
-  - World of Warcraft - **semmons99** (not active)
+- Shane Emmons: **semmons99**
+  - Diablo III 
+  - World of Warcraft
+
+- Jordan Byron: **ORiOn7224**
+  - Diablo III
+  - Star Craft II
 
 # Minecraft
 
-- Shane Emmons - **semmons99**
+- Shane Emmons: **semmons99**
+- Jordan Byron: **ORiOn7224**
 
 # PSN
 
-- Shane Emmons - **semmons99**
+- Shane Emmons: **semmons99**
 
 # Steam
 
-- Shane Emmons - **[semmons99](http://steamcommunity.com/id/semmons99)**
+- Shane Emmons: **[semmons99](http://steamcommunity.com/id/semmons99)**
+- Jordan Byron: **[ORiOn7224](http://steamcommunity.com/profiles/76561197992872668)**
+  - TF2
+  - HL:DM
+  - L4D (1 & 2)
 
 # Xbox Live
 
-- Shane Emmons - **[semmons99](http://live.xbox.com/en-US/Profile?gamertag=semmons99)**
+- Shane Emmons: **[semmons99](http://live.xbox.com/en-US/Profile?gamertag=semmons99)**

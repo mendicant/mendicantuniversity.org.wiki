@@ -1,5 +1,5 @@
 > **NOTE:** Much like [[everything else in Mendicant University|Mendicant University roadmap]] right now, this page is a work in progress.
 
-Expect to see a more fleshed out guide here by mid-to-late May. For now, please catch up with us either via the **#mendicant** channel on Freenode, or via **@mendicant_news** on Twitter. We'd be happy to answer any questions you have about our school.
+Expect to see a more fleshed out guide here by mid-to-late May. For now, please catch up with us either via the **#mendicant** channel on Freenode, our [community mailing list](http://lists.mendicantuniversity.org/listinfo.cgi/community-mendicantuniversity.org), or via **@mendicant_news** on Twitter. We'd be happy to answer any questions you have about our school.
 
 Unless otherwise noted, all activities listed on http://mendicantuniversity.org will be held in the **#mendicant** channel.

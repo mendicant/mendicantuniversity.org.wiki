@@ -13,6 +13,9 @@ Welcome Mendicant Gamers! Please add yourself below to each of the applicable ga
 - Gonzalo Rodriguez: **Nerian**
   - Warcraft 3, mostly Dota
 
+- Andres Freyria: **Lance#1121**
+  - Diablo III
+
 # Minecraft
 
 - Shane Emmons: **semmons99**
@@ -29,6 +32,10 @@ Welcome Mendicant Gamers! Please add yourself below to each of the applicable ga
   - TF2
   - HL:DM
   - L4D (1 & 2)
+- Andres Freyria: **[Lance](steamcommunity.com/id/lanzoma)
+  - TF2
+  - L4D (1)
+  - DotA 2
 
 # Xbox Live
 

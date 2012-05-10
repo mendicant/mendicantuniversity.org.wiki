@@ -8,20 +8,20 @@ The website is a simple static site built with jekyll, which means that by follo
 2. Checkout a new local feature branch with a descriptive name, e.g. `add-study-group-announcement-may-20`.
 3. Edit a file in the `_posts/activities` directory, named like e.g. `2012-05-20-study-group.markdown`. The date in the front of the filename is important to include.
 4. Add the following (YAML) text to the top of the file:
-
->    ---<br/>
->    title: "Study group on the Foo framework"<br/>
->    category: activities<br/>
->    layout: post<br/>
->    tags: frontpage<br/>
->    ---<br/>
-
+```
+---
+title: "Study group on the Foo framework"
+category: activities
+layout: post
+tags: frontpage
+---
+```
 5. Commit your changes.
 6. Review your changes by running jekyll locally from the root directory
-
->    bundle install<br/>
->    bundle exec jekyll --server<br/>
-
+```
+bundle install
+bundle exec jekyll --server
+```
 This will compile the markdown and spin up a webrick server on port 4000. Browse `http://localhost:4000/` to make sure the site looks ok and your new activity appears on the front page.
 
 6. If you have commit access to the github repo, you can go ahead and push to the `gh-pages` branch before asking for a review.

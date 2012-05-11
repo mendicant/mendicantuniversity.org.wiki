@@ -11,6 +11,7 @@ You can also use [this etherpad](http://mendicantuniversity.org:9001/p/hackday4)
 ### People and Projects
 
 _Your name and plans here._
-[[Gregory Brown]] - Misc. stuff for Mendicant University and Practicing Ruby 
-[Francesco Rodríguez](https://github.com/frodsan) - Rails issues and docs.  
-[Washington Luiz](https://github.com/huoxito)
+
+* [[Gregory Brown]] - Misc. stuff for Mendicant University and Practicing Ruby 
+* [Francesco Rodríguez](https://github.com/frodsan) - Rails issues and docs.  
+* [Washington Luiz](https://github.com/huoxito)

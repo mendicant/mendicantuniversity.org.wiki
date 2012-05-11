@@ -20,7 +20,7 @@
 
 * As transparent as possible
 * Supporting members are encouraged to become part of the decision process
-* Sensitive matters are taken care by a group of former staff members who assume a moderator role
+* Sensitive matters are taken care by a group of staff members who assume a moderator role
 
 ### How do you meet?
 

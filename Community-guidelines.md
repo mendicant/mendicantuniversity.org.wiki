@@ -1,29 +1,32 @@
 # Mendicant University guidelines
 
-### What is happening here?
+### What is happening here? Why Mendicant?
 
-* A community of software developers that want to learn together
-* Focused on learn by doing.
-* Hava a positive impact on the world
+* A community of software developers spread around the world that want to learn and grow together
+* Completely free and open
+* No corporate sponsorship
+* We believe that solving actual problems with the appropriate feedback will result in:
+  * Meaningful work delivered
+  * A positive impact on the world
+  * Deeper learning opportunities for all involved
 
-### Is it a regular university?
+### What does the university part stands for?
 
+* Not an university in the traditional sense. "A school without courses"
 * Some recurring activities
-* Students propose and organize activities out of the periodic schedule
-* Open to everyone
+* Members propose and organize activities out of the periodic schedule
 
 ### How do you organize?
 
 * As transparent as possible
-* Supporting members become part of the decision process
+* Supporting members are encouraged to become part of the decision process
+* Sensitive matters are taken care by a group of former staff members who assume a moderator role
 
-### Where do you meet?
+### How do you meet?
 
-* Internet based
-* People all around the world
+* Using open ended services on the internet (IRC, mailing list, wiki, site)
 
 ### Are there any rules?
 
-* Respect is a must
-* MU can be demanding some times. Do not forget about your family and friends.
+* Don't be a jerk. Respect is a must
 * Have fun!

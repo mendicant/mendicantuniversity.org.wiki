@@ -29,4 +29,5 @@
 ### Are there any rules?
 
 * Don't be a jerk. Respect is a must
+* Don't participate primarily out of self-interest
 * Have fun!

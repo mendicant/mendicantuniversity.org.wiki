@@ -7,7 +7,7 @@ The website is a simple static site built with jekyll, which means that by follo
 1. Clone the mendicantuniversity.org repo.
 2. Checkout a new local feature branch with a descriptive name, e.g. `add-study-group-announcement-may-20`.
 3. Edit a file in the `_posts/activities` directory, named like e.g. `2012-05-20-study-group.markdown`. The date in the front of the filename is important to include.
-If you want to meet at a certain time make sure to use UTC
+If you want to meet at a certain time make sure to use UTC.
 4. Add the following (YAML) text to the top of the file:
 ```
 ---

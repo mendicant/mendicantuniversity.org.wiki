@@ -6,7 +6,7 @@ Check out what folks did on the last three hack days [here](https://github.com/m
 
 Please add your name and what you plan to work on during the hack day below. If you don't have a project to work on, list yourself anyway to let folks know you'd be willing to help them with their work.
 
-You can also use [this etherpad](http://mendicantuniversity.org:9001/p/hackday4) for any discussion where that's more suitable.
+You can also use [this etherpad](http://community.mendicantuniversity.org:9001/p/hackday4) for any discussion where that's more suitable.
 
 ### People and Projects
 

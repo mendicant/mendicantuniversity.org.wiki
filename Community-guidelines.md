@@ -13,7 +13,7 @@
 ### What does the university part stands for?
 
 * Not an university in the traditional sense. "A school without courses"
-* Some recurring activities
+* Some recurring activities and events
 * Members propose and organize activities out of the periodic schedule
 
 ### How do you organize?

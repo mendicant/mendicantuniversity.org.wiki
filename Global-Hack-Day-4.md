@@ -16,3 +16,4 @@ _Your name and plans here._
 * [Francesco Rodríguez](https://github.com/frodsan) - Rails issues and docs.  
 * [Washington Luiz](https://github.com/huoxito)
 * [[Shane Emmons]] - [Anita](https://github.com/mendicant/anita)
+* Zlatko Duric - [Monthly invoice](https://github.com/zladuric/Monthly-Invoice) - a basic app for generating monhtly service invoice

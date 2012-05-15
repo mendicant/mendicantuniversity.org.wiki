@@ -7,7 +7,7 @@ Welcome Mendicant Gamers! Please add yourself below to each of the applicable ga
   - World of Warcraft
 
 - Jordan Byron: **ORiOn7224**
-  - Diablo III
+  - Diablo III (Eventually, sometime soon ...)
   - Star Craft II
 
 - Gonzalo Rodriguez: **Nerian**

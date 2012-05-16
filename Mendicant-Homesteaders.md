@@ -9,3 +9,4 @@ The following folks have committed to spend at least 5 hours a week for 12 weeks
 * [[Eric Gjertsen]]
 * [[Shane Emmons]]
 * [[Rafa de Castro]]
+* [[Andrew Rosa]]

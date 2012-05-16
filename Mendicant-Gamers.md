@@ -2,7 +2,7 @@ Welcome Mendicant Gamers! Please add yourself below to each of the applicable ga
 
 # Battle.net
 
-- Shane Emmons: **semmons99**
+- Shane Emmons: **semmons99#1644**
   - Diablo III 
   - World of Warcraft
 

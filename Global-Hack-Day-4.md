@@ -18,3 +18,4 @@ _Your name and plans here._
 * [[Shane Emmons]] - [Anita](https://github.com/mendicant/anita)
 * Zlatko Duric - [Monthly invoice](https://github.com/zladuric/Monthly-Invoice) - a basic app for generating monhtly service invoice. Spoke to Shane at Office hours, and got encouraged to come and try. (Edit: might be about an hour or so late.)
 * [Eric Gjertsen](https://github.com/ericgj) - Not sure how much I'll be available, but want to take a look at the [d3.js](http://d3js.org/) visualization library.
+* [[Jordan Byron]] (jordanbyron) - Merge any outstanding pull requests for [Mission of Mercy](https://github.com/mission-of-mercy/mission-of-mercy) and maybe do a little hacking on [Practicing Ruby's Rails app](https://github.com/elm-city-craftworks/practicing-ruby-web)

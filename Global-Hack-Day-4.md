@@ -17,3 +17,4 @@ _Your name and plans here._
 * [Washington Luiz](https://github.com/huoxito)
 * [[Shane Emmons]] - [Anita](https://github.com/mendicant/anita)
 * Zlatko Duric - [Monthly invoice](https://github.com/zladuric/Monthly-Invoice) - a basic app for generating monhtly service invoice. Spoke to Shane at Office hours, and got encouraged to come and try. (Edit: might be about an hour or so late.)
+* Eric Gjertsen - Not sure how much I'll be available, but want to take a look at the [d3.js](http://d3js.org/) visualization library.

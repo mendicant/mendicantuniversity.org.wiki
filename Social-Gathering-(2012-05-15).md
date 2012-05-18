@@ -1,5 +1,3 @@
-## #mendicant
-
 *2012-05-15 15:05:20 UTC* - **seacreature** - I guess it is time for us to gather socially
 
 *2012-05-15 15:05:38 UTC* - **semmons99** - I fell both social and gatherful right now

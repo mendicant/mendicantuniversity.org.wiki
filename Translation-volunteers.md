@@ -4,4 +4,4 @@ If you are willing to help out translating some of our materials from English to
 
 * [burningTyger](https://github.com/burningTyger) (b6tyger@gmail.com): German
 * [Ricardo Mendes](https://github.com/locks) (rokusu@gmail.com): Portuguese
-* [marspalepurple](https://github.com/marspalepurple)  (y.jx.shadow@gmail.com): Chinese
+* [Xianjun Yang](https://github.com/marspalepurple)  (y.jx.shadow@gmail.com): Chinese

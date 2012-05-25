@@ -16,6 +16,10 @@ Welcome Mendicant Gamers! Please add yourself below to each of the applicable ga
 - Andres Freyria: **Lance#1121**
   - Diablo III
 
+- Gregory Brown: **seacreature#1285**
+  - Diablo III
+  - Starcraft II
+
 # Minecraft
 
 - Shane Emmons: **semmons99**

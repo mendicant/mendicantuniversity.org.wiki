@@ -1,9 +1,5 @@
 # Town Hall Meeting 2012 May 24 - Defining the culture of Mendicant University
 
-[Build-up: Road to Defining our Culture](http://mendicantuniversity.org/updates/2012/05/06/the-road-to-defining-our-culture.html)
-[Announcement](http://mendicantuniversity.org/activities/2012/05/24/town-hall.html)
-[Transcript](https://gist.github.com/2787815)
-
 Making the transition from a private to a public community creates some challenges. One of the most important right now is to keep developing a common culture while making things easier for newcomers. That's why we're trying to develop some guidelines or common values. Think something similar to [Hacker News guidelines](http://ycombinator.com/newsguidelines.html). Nothing will be set in stone though, our goal it to keep revising these ideas as we move forward.
 
 The main points discussed where:

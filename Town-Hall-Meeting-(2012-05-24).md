@@ -43,11 +43,6 @@ One idea we'll look into is to have an event devoted to foster contributions to 
 
 ## Transcript
 
-[Source](http://anita.mendicantuniversity.org/mendicant/2012-05-24..2012-05-25.md)
-
-
-## #mendicant 
-
 *2012-05-24 14:04:51 UTC* - **seacreature** - hi everyone! 
 
 *2012-05-24 14:05:16 UTC* - **jordanbyron** - HI !!! 

@@ -14,7 +14,8 @@ The main points discussed where:
 * General Q&A
 
 ### What MU is for folks who are here for a while?
-It's a safe place to learn and share ideas, where there was never a fear of douchbaggery. This doesn't mean that all communication took an extremely politically correct tone or people couldn't be critical of one another. It means however that no one would get ridiculed for lack of knowledge or making a technical mistake for example.
+
+It's a safe place to learn and share ideas, where there was never a fear of unfriendly behavior. This doesn't mean that all communication took an extremely politically correct tone or people couldn't be critical of one another. It means however that no one would get ridiculed for lack of knowledge or making a technical mistake for example.
 
 Online environments can be hostile to some point and having this feeling of safety is essential for the real learning to happen. Respect was always present on Mendicant and that's one of the reasons why it's a healthy community to this day.
 

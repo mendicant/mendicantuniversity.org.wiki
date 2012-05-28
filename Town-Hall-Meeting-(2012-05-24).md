@@ -39,5 +39,3 @@ Now that our courses and main OSS projects are indefinitely on hold we need to f
 We already have our scheduled Hack Days. They are more suitable however to continued involvement to OSS. They are not the best approach for someone that wants to create his/her very first patch.
 
 One idea we'll look into is to have an event devoted to foster contributions to a single project. Even if the limited time might not be enough to have a fully acceptable patch by the end of the session, it will get everyone at least to start a pull request.
-
-### General Q&A

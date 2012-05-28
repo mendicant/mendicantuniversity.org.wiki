@@ -5,7 +5,7 @@ Making the transition from a private to a public community creates some challeng
 The main points discussed were:
 
 * The importance of safety
-* How to keep Mendicant a safe environment as it grows
+* Keeping Mendicant a safe environment as it grows
 * Why do we focus on OSS?
 * How will the new Mendicant promote OSS?
 
@@ -15,7 +15,7 @@ Mendicant University a safe place to learn and share ideas, where there was neve
 
 Online environments can be hostile to some point and having this feeling of safety is essential for the real learning to happen. Respect was always present on Mendicant and that's one of the reasons why it's a healthy community to this day.
 
-### How to help keep MU safe as we grow in public?
+### Keeping MU safe as we grow in public?
 
 One thing we learned is that creating too much policy doesn't work. So we won't put much effort into keeping "bad eggs" out of the mix this time. Rather than define an "acceptable behavior" we'll lead by example.
 

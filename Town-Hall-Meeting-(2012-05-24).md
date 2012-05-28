@@ -2,16 +2,16 @@
 
 Making the transition from a private to a public community creates some challenges. One of the most important right now is to keep developing a common culture while making things easier for newcomers. That's why we're trying to develop some guidelines or common values. Think something similar to [Hacker News guidelines](http://ycombinator.com/newsguidelines.html). Nothing will be set in stone though, our goal it to keep revising these ideas as we move forward.
 
-The main points discussed where:
-* What MU is for folks who are here for a while?
-* How to help keep MU safe as we grow in public?
-* Why MU wants to promote OSS?
-* How to foster OSS contributions in the new MU way of doing things?
-* General Q&A
+The main points discussed were:
 
-### What MU is for folks who are here for a while?
+* The importance of safety
+* How to keep Mendicant a safe environment as it grows
+* Why do we focus on OSS?
+* How will the new Mendicant promote OSS?
 
-It's a safe place to learn and share ideas, where there was never a fear of unfriendly behavior. This doesn't mean that all communication took an extremely politically correct tone or people couldn't be critical of one another. It means however that no one would get ridiculed for lack of knowledge or making a technical mistake for example.
+### The importance of safety
+
+Mendicant University a safe place to learn and share ideas, where there was never a fear of unfriendly behavior. This doesn't mean that all communication took an extremely politically correct tone or people couldn't be critical of one another. It means however that no one would get ridiculed for lack of knowledge or making a technical mistake for example.
 
 Online environments can be hostile to some point and having this feeling of safety is essential for the real learning to happen. Respect was always present on Mendicant and that's one of the reasons why it's a healthy community to this day.
 

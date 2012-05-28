@@ -14,13 +14,13 @@ The main points discussed where:
 * General Q&A
 
 ### What MU is for folks who are here for a while?
-It's a safe place to learn and share ideas, where there was never a fear of douchbaggery. This doesn't mean that all communication would take an extremely politically correct tone or people wouldn't be critical of one another. It means however that no one would get ridiculed for lack of knowledge or making a technical mistake for example.
+It's a safe place to learn and share ideas, where there was never a fear of douchbaggery. This doesn't mean that all communication took an extremely politically correct tone or people couldn't be critical of one another. It means however that no one would get ridiculed for lack of knowledge or making a technical mistake for example.
 
 Online environments can be hostile to some point and having this feeling of safety is essential for the real learning to happen. Respect was always present on Mendicant and that's one of the reasons why it's a healthy community to this day.
 
 ### How to help keep MU safe as we grow in public?
 
-One thing we learned from previous MU years is that creating too much policy doesn't work. So we won't put much effort into keeping "bad eggs" out of the mix this time. Rather than define an "acceptable behavior" we'll lead by example.
+One thing we learned is that creating too much policy doesn't work. So we won't put much effort into keeping "bad eggs" out of the mix this time. Rather than define an "acceptable behavior" we'll lead by example.
 
 As we set good examples and encourage others who are doing the same we create a nice positive influence on the community as a whole. By promoting and making the good deeds visible we'll send a clear message of what we're trying to do here and also attract people who share the values we identify with.
 

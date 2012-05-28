@@ -6,8 +6,8 @@ The main points discussed were:
 
 * The importance of safety
 * Keeping Mendicant a safe environment as it grows
-* Why do we focus on OSS?
-* How will the new Mendicant promote OSS?
+* Our reason for working on OSS
+* Our plans to promote OSS in the future
 
 ### The importance of safety
 
@@ -21,7 +21,7 @@ One thing we learned is that creating too much policy doesn't work. So we won't 
 
 As we set good examples and encourage others who are doing the same we create a nice positive influence on the community as a whole. By promoting and making the good deeds visible we'll send a clear message of what we're trying to do here and also attract people who share the values we identify with.
 
-### Why MU wants to promote OSS?
+### Our reason for working on OSS
 
 Mendicant has always been an environment that encouraged OSS contribution. Many members made their first contribution while involved in some way or another with MU. There was always plenty of help to take that first step, which is in many ways the hardest.
 
@@ -29,7 +29,7 @@ A programmer might benefit from contributing to OSS when it comes to work prospe
 
 We promote it because we feel it's the most practical way for us to freely exchange ideas and make progress together as a group who want to use software to make meaningful changes in the world.
 
-### How to foster OSS contributions in the new MU way of doing things?
+### Our plans to promote OSS in the future
 
 Now that our courses and main OSS projects are indefinitely on hold we need to find new ways to get people involved.
 

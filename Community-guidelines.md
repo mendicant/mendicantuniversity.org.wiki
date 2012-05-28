@@ -9,7 +9,7 @@
   * Meaningful work delivered
   * A positive impact on the world
   * Deeper learning opportunities for all involved
-* A safe environment were respectful behavior is nourished is essential for the real learning to happen
+* A safe environment were respectful behavior is nourished is essential for real learning to happen
 * Our way of doing things is to set good examples, encourage others to do the same and then recognize and promote the good deeds so that we can attract people who share the values we identify with
 * We promote OSS because we feel it's the most practical way for us to freely exchange ideas and make progress together as a group who want to use software to make meaningful changes in the world.
 

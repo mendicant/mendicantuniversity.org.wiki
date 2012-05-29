@@ -1,5 +1,3 @@
-OK, so you want to organize an MU study group, or code reading, or offer office hours on IRC. How do you post to mendicantuniversity.org to get the word out?  
-
 The website is a simple static site built with jekyll, which means that by following a few conventions, it's basically a matter of editing markdown files in whatever editor you like, and following a git workflow.
 
 (Click here for more info about using [jekyll](https://github.com/mojombo/jekyll/wiki), [git/github](http://help.github.com/), or [markdown](http://daringfireball.net/projects/markdown/syntax).)

@@ -8,7 +8,8 @@ OK, so you want to organize an MU study group, or code reading, or offer office 
 
 4. Also post an announcement to the forum in the "Announcements" category.  _Likewise, people should be instructed to get notifications about announced activities._
 
-5. Write a followup about the event on the wiki after it is over, and link to it from the [[Activities]] index page _(to be created)._
+5. Read __[[How to run a study session]]__ 
 
-6. Also post a link to the followup in the forum "Announcements" category.
+6. Write a followup about the event on the wiki after it is over, and link to it from the [[Activities]] index page _(to be created)._
 
+7. Also post a link to the followup in the forum "Announcements" category.

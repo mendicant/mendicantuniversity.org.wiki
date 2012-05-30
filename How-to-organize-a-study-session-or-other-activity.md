@@ -1,6 +1,6 @@
 OK, so you want to organize an MU study group, or code reading, or offer office hours on IRC. How do you get folks together to plan it, announce when it's scheduled, and let the community know what great stuff is happening?
 
-1. Create a post in an "Event Planning" category in the [MU forums](http://forum.mendicantuniversity.org) where interest in the event / scheduling can be discussed. _Note that when the community at large starts using the forums, they should be instructed to turn on email notifications for this category if they're interested in getting involved in upcoming activities._
+1. Create a post in the "Meta discussions" category in the [MU forums](http://forum.mendicantuniversity.org) where interest in the event / scheduling can be discussed. _Note that when the community at large starts using the forums, they should be instructed to turn on email notifications for this category if they're interested in getting involved in upcoming activities._
 
 2. Check the website and forum for other upcoming MU events, and when possible try to schedule your event around them.
 

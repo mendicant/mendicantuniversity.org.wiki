@@ -24,4 +24,7 @@ bundle exec jekyll --server
 This will compile the markdown and spin up a webrick server on port 4000. Browse `http://localhost:4000/` to make sure the site looks ok and your new activity appears on the front page.
 
 6. If you have commit access to the github repo, you can go ahead and push to the `gh-pages` branch before asking for a review.
+
 7. Otherwise, push your local branch and create a pull request for review.
+
+8. When your activity is completed, push an update which removes the frontpage tag.

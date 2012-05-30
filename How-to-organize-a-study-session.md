@@ -6,7 +6,7 @@ OK, so you want to organize an MU study group, or code reading, or offer office 
 
 3. If the event is a go, add an announcement to the website (see [[How to post an activity to mendicantuniversity.org]]).
 
-4. Also post an announcement to the forum in the "Announcements" category.  _Likewise, people should be instructed to get notifications about announced activities._
+4. Also post an announcement to the forum in the "Study Sessions" category.  _Likewise, people should be instructed to get notifications about announced activities._
 
 5. Read [[How to run a study session]]
 

@@ -10,6 +10,6 @@ OK, so you want to organize an MU study group, or code reading, or offer office 
 
 5. Read [[How to run a study session]]
 
-6. Write a followup about the event on the wiki after it is over, and link to it from the [[Activities]] index page _(to be created)._
+6. Write a followup about the event on the wiki after it is over, and link to it from the [[Activities]] index page.
 
 7. Also post a link to the followup in the forum "Study Sessions" category.

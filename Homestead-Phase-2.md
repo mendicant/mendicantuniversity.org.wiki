@@ -1,0 +1,1 @@
+Include here a list of specific, actionable things that can be done to help with phase 2 of homesteading.

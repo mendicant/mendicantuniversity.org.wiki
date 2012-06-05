@@ -1,0 +1,12 @@
+14 June 2012, 18:00 - 02:00 UTC
+
+Mendicant University is proud to be hosting its fifth global hack day on Thursday, June 14. All are welcome to participate, whether they are MU community members or not.
+
+Check out what folks did on the last four hack days: [one](https://github.com/mendicant-university/hackday/wiki/Global-Hack-Day-1), [two](https://github.com/mendicant-university/hackday/wiki/Global-Hack-Day-2), [three](https://github.com/mendicant-university/hackday/wiki/Global-Hack-Day-3), and [four](https://github.com/mendicant/mendicantuniversity.org/wiki/Global-Hack-Day-4/).
+
+Please add your name and what you plan to work on during the hack day below. If you don't have a project to work on, list yourself anyway to let folks know you'd be willing to help them with their work.
+
+### People and Projects
+
+* [Carol Nichols]() (carols10cents) - [rstat.us](http://github.com/hotsh/rstat.us)
+* Add your name and plans here!

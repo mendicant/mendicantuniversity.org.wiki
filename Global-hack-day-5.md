@@ -1,6 +1,6 @@
 14 June 2012, 18:00 - 02:00 UTC
 
-Mendicant University is proud to be hosting its fifth global hack day on Thursday, June 14. All are welcome to participate, whether they are MU community members or not.
+Mendicant University is proud to be hosting its fifth global hack day on Thursday, June 14. All are welcome to participate, whether they are MU community members or not. Check out [the announcement](http://mendicantuniversity.org/activities/2012/06/14/global-hack-day-5.html) for more details!
 
 Check out what folks did on the last four hack days: [one](https://github.com/mendicant-university/hackday/wiki/Global-Hack-Day-1), [two](https://github.com/mendicant-university/hackday/wiki/Global-Hack-Day-2), [three](https://github.com/mendicant-university/hackday/wiki/Global-Hack-Day-3), and [four](https://github.com/mendicant/mendicantuniversity.org/wiki/Global-Hack-Day-4/).
 

@@ -8,5 +8,5 @@ Please add your name and what you plan to work on during the hack day below. If 
 
 ### People and Projects
 
-* [Carol Nichols]() (carols10cents) - [rstat.us](http://github.com/hotsh/rstat.us)
+* [Carol Nichols](https://github.com/clnclarinet) (carols10cents) - [rstat.us](http://github.com/hotsh/rstat.us)
 * Add your name and plans here!

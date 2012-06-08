@@ -23,7 +23,8 @@ bundle exec jekyll --server
 ```
 This will compile the markdown and spin up a webrick server on port 4000. Browse `http://localhost:4000/` to make sure the site looks ok and your new activity appears on the front page. 
 
-__NOTE__: Try to keep recent updates and activities as balanced as possible. This can be achieved by displaying up to 5 items in each list, editing down as necessary by posted / activity date.
+    __NOTE__: Try to keep recent updates and activities as balanced as possible. This can be achieved by
+    displaying up to 5 items in each list, editing down as necessary by posted / activity date.
 
 6. If you have commit access to the github repo, you can go ahead and push to the `gh-pages` branch before asking for a review.
 

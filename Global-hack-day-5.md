@@ -15,5 +15,6 @@ Please add your name and what you plan to work on during the hack day below. If 
 * [[Jia Brown]] (sindhri) - reading discussions about a/b test and multi-armed bandit test. http://news.ycombinator.com/item?id=4040022
 * [Ricardo Mendes](https://github.com/locks) (locks) - the [selfml gem](https://rubygems.org/gems/selfml) needs a code review so I get a reality check. code is at https://github.com/locks/self-ml
 * [Brent Vatne](https://github.com/brentvatne) (notbrent) - discussing javascript and hopefully getting a bit more work done on [deck](https://github.com/brentvatne/deck/tree/backbone)
+* [Piotr Szotkowski](http://community.mendicantuniversity.org/people/chastell) (chastell) – maybe some hacking on [art décomp](https://github.com/chastell/art-decomp), probably some family hacking on Marta’s well-being after her recent wisdom tooth extraction
 
 * Add your name and plans here!

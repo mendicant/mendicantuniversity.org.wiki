@@ -13,4 +13,6 @@ Please add your name and what you plan to work on during the hack day below. If 
 * [[Jordan Byron]] (jordanbyron) - Minor [mendicantuniversity.org](https://github.com/mendicant/mendicantuniversity.org) feature work and testing / merging [this patch](https://github.com/mendicant-university/md_emoji/pull/7) for md_emoji.
 * [[Gregory Brown]] (sandal) - Project not decided yet, but will start hacking around 21:00 UTC
 * [[Jia Brown]] (sindhri) - reading discussions about a/b test and multi-armed bandit test. http://news.ycombinator.com/item?id=4040022
+* [Ricardo Mendes](https://github.com/locks) (locks) - the [selfml gem](https://rubygems.org/gems/selfml) needs a code review so I get a reality check. code is at https://github.com/locks/self-ml
+
 * Add your name and plans here!

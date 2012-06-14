@@ -8,7 +8,7 @@ Please add your name and what you plan to work on during the hack day below. If 
 
 ### People and Projects
 
-* [Carol Nichols](https://github.com/clnclarinet) (carols10cents) - [rstat.us](http://github.com/hotsh/rstat.us)
+* [Carol Nichols](https://github.com/clnclarinet) (carols10cents) - [rstat.us](http://github.com/hotsh/rstat.us) (Need something to do?? https://github.com/hotsh/rstat.us/issues ;)
 * [Renato Zannon](https://github.com/riccieri) (riccieri) - Still no project. I'll be able to start on 22:00 UTC
 * [[Jordan Byron]] (jordanbyron) - Minor [mendicantuniversity.org](https://github.com/mendicant/mendicantuniversity.org) feature work and testing / merging [this patch](https://github.com/mendicant-university/md_emoji/pull/7) for md_emoji.
 * [[Gregory Brown]] (sandal) - Project not decided yet, but will start hacking around 21:00 UTC

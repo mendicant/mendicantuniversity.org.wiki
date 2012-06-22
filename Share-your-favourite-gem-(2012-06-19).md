@@ -21,3 +21,9 @@ Several fantastic gems were discussed and here they are in no particular order:
 * [Draper](https://github.com/jcasimir/draper) - Add decorators to your models.
 
 It was a great exchange of knowledge and ideas, thank you to everyone who attended and contributed.
+
+---
+More gem suggestions below:
+
+* [Slim](http://slim-lang.com) - HTML templating stripped down even further than HAML, and runs faster _[[Eric Gjertsen]]_
+

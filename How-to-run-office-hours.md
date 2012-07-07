@@ -1,4 +1,4 @@
-Originally, _office hours_ referred to times that instructors and mentors made themselves available on IRC during the MU core course, and answer questions and take a temperature check. Now anyone can hold "office hours" as a way of contributing back to the MU community. 
+Originally, _office hours_ referred to times that instructors and mentors made themselves available on IRC during the MU core course, to answer questions and take a temperature check. Now anyone can hold "office hours" as a way of contributing back to the MU community. 
 
 Basically, when you announce you are holding office hours at a certain time, you are saying you're willing to field questions on IRC, look at people's code, give general suggestions or links to articles, etc. **However, you shouldn't feel you have to answer every question that comes up.**  If you don't know the technology or problem domain, feel free to say so and throw out the question to others. There is always bound to be someone lurking who has something to say, accurate or not ;)  
 

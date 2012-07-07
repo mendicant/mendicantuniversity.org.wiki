@@ -4,7 +4,7 @@ Basically, when you announce you are holding office hours at a certain time, you
 
 Also, **you may want to focus the discussion up front.** For instance, Jordan Byron has run office hours specifically focused on front-end issues. This can sometimes be more helpful in generating discussion than completely open-ended office hours.
 
-If you have to leave unexpectedly and come back during the announced hours, **let people know when you leave and come back**.
+If you have to leave unexpectedly during the announced hours, **let people know when you leave and come back**.
 
 Don't feel you have to put in many hours for it to be worth it. **Even an hour here and there can be fruitful**, especially if people know it's happening well in advance.
 
